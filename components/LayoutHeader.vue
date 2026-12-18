@@ -19,7 +19,7 @@ const [visible, container] = useVisible();
     </div>
     <LayoutNavigation class="md:flex-1" />
     <div class="lt-md:flex-1 lt-md:flex lt-md:items-center lt-md:justify-end">
-      <button class="md:hidden">
+      <button class="md:hidden inline-flex items-center justify-center min-w-11 min-h-11">
         <div
           class="i-mdi:menu text-xl"
           @click="open = true"

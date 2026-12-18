@@ -17,11 +17,6 @@ export const layoutSocials: Social[] = [
     link: "https://t.me/vxglobal",
   },
   {
-    name: "Email",
-    icon: "i-mdi:email",
-    link: "mailto:mark@transendentconcepts.com",
-  },
-  {
     name: "Twitter",
     icon: "i-fa-brands:twitter",
     link: "https://x.com/VXglobalSG",

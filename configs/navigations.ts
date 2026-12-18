@@ -16,11 +16,15 @@ export const layoutNavigations: Navigation[] = [
     icon: "i-octicon:info-24",
   },
   {
-    name: "Portfolio",
-    link: { path: "/", hash: "#portfolio" },
+    name: "What we source",
+    link: { path: "/", hash: "#sourcing" },
   },
   {
-    name: "Services",
-    link: { path: "/", hash: "#services" },
+    name: "How we work",
+    link: { path: "/", hash: "#how-we-work" },
+  },
+  {
+    name: "Contact",
+    link: { path: "/", hash: "#contact" },
   },
 ];
