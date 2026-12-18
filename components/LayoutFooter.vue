@@ -49,7 +49,7 @@ const [visible, container] = useVisible();
             <NuxtLink
               v-for="navigation in layoutNavigations"
               :href="navigation.link"
-              class="py-2 text-white/75 hover:text-gold transition-colors text-nowrap lt-md:leading-relaxed lt-md:text-xs md:text-base lg:text-xl 3xl:text-2xl leading-loose"
+              class="inline-flex items-center min-h-11 py-2 text-white/75 hover:text-gold transition-colors text-nowrap lt-md:leading-relaxed lt-md:text-xs md:text-base lg:text-xl 3xl:text-2xl leading-loose"
               >{{ navigation.name }}</NuxtLink
             >
           </div>
@@ -67,7 +67,7 @@ const [visible, container] = useVisible();
               v-for="navigation in layoutSocials"
               :href="navigation.link"
               target="_blank"
-              class="py-2 text-white/75 hover:text-gold transition-colors text-nowrap lt-md:leading-relaxed lt-md:text-xs md:text-base lg:text-xl 3xl:text-2xl leading-loose"
+              class="inline-flex items-center min-h-11 py-2 text-white/75 hover:text-gold transition-colors text-nowrap lt-md:leading-relaxed lt-md:text-xs md:text-base lg:text-xl 3xl:text-2xl leading-loose"
               >{{ navigation.name }}</NuxtLink
             >
           </div>

@@ -15,8 +15,9 @@ useHead({
 });
 
 useSeoMeta({
-  title: "VxGlobal | Accelerating Growth in Southeast Asia",
-  description: "Dealflow, business development and portfolio management",
+  title: "VxGlobal | Singapore Procurement Office",
+  description:
+    "VX Global Pte Ltd sources private-label consumer products from manufacturers in China and Southeast Asia.",
   ogImage: "https://vxglobal.vercel.app/screenshot.png",
   twitterCard: "summary_large_image",
   ogType: "website",

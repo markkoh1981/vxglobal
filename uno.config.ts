@@ -46,7 +46,7 @@ export default defineConfig({
       // '7xl': '2816px',
     },
   },
-  extendTheme: (theme) => ({
+  extendTheme: (theme: { breakpoints?: Record<string, string> }) => ({
     ...theme,
     breakpoints: {
       ...theme.breakpoints,

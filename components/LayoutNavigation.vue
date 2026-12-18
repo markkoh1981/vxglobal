@@ -57,7 +57,7 @@ onClickOutside(navigation, () => (open.value = false));
           v-for="social in layoutSocials"
           target="_blank"
           :href="social.link"
-          class="p-2 rounded border border-gold-dim/40 bg-gold/10 hover:border-gold hover:bg-gold/20 transition-colors"
+          class="inline-flex items-center justify-center min-w-11 min-h-11 p-2 rounded border border-gold-dim/40 bg-gold/10 hover:border-gold hover:bg-gold/20 transition-colors"
         >
           <div :class="social.icon" class="lt-md:text-base"/>
         </NuxtLink>
